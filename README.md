@@ -77,5 +77,4 @@ React_Assignment-7-Dashboard-With-Tailwind-Css/
 
 **Muhammad Shakir**
 
-- **GitHub:** [@Shaki-r](https://github.com/Shaki-r)
 - **LinkedIn:** [Muhammad Shakir](https://www.linkedin.com/in/shakir-afridi-356721404/)
